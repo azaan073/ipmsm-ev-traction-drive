@@ -1,0 +1,22 @@
+# MATLAB autosave and editor backups
+*.asv
+*.m~
+
+# Simulink cache and build artefacts
+*.slxc
+slprj/
+*_grt_rtw/
+*_ert_rtw/
+*.mexw64
+*.mexa64
+*.mexmaci64
+
+# Simulation outputs and session files
+*.mat
+*.sldd.bak
+*.autosave
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
