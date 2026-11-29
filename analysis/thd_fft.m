@@ -1,3 +1,14 @@
+%% thd_fft.m
+% Current THD of the 20 kHz SPWM inverter driving a balanced R-L load
+% (R = 5 ohm, L = 30 mH per phase, star-connected), by FFT.
+%
+% Input : out.Ip - phase-A load current logged by the SPWM inverter test
+%         model (a separate model, not included in this repository).
+% Method: discard the first 0.1 s (start-up transient), remove DC, FFT,
+%         take the 50 Hz fundamental, then
+%         THD = sqrt(Irms^2 - I1rms^2) / I1rms,  DF = I1rms / Irms.
+% Result reported in the README: THD = 1.48 %, DF = 0.9999.
+
 % Get current and time
 
 t = out.Ip.time;
